@@ -9,3 +9,7 @@ Clean up code
 ## Update
 
 Update .gitignore
+
+## Update
+
+Update README with examples
