@@ -13,3 +13,7 @@ Update .gitignore
 ## Update
 
 Update README with examples
+
+## Update
+
+Update dependencies
