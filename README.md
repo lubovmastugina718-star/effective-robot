@@ -17,3 +17,7 @@ Update README with examples
 ## Update
 
 Update dependencies
+
+## Update
+
+Update environment variables
