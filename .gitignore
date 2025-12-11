@@ -3,3 +3,5 @@ node_modules/
 *.log
 
 # Update tests
+
+# Add new endpoint
