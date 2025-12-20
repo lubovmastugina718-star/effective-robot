@@ -25,3 +25,7 @@ Update environment variables
 ## Update
 
 Add new test case
+
+## Update
+
+Fix compatibility issue
