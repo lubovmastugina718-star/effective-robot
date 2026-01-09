@@ -33,3 +33,7 @@ Fix compatibility issue
 ## Update
 
 Add input validation
+
+## Update
+
+Update dependencies version
