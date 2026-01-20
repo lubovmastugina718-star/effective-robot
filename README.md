@@ -37,3 +37,7 @@ Add input validation
 ## Update
 
 Update dependencies version
+
+## Update
+
+Improve error messages
