@@ -3,3 +3,5 @@ const view = () => {
 };
 
 # Fix bug in validation
+
+# Refactor code structure
